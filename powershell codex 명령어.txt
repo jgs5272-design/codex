@@ -1,0 +1,12 @@
+**Codex 켜기**
+
+아래 명령을 붙여 넣고 Enter를 누르세요. `codex-work`라는 작업 폴더를 만들고 거기서 Codex를 열어요.
+
+
+mkdir "$HOME\codex-work" -Force; cd "$HOME\codex-work"; codex
+
+
+- 폴더를 신뢰하는지 물으면, 방금 만든 빈 폴더이니 **예(Yes)**를 골라도 돼요.
+- 훅 검토 창이 뜨면 **3번 Continue without trusting**을 고르세요.
+
+
